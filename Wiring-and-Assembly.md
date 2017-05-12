@@ -28,4 +28,4 @@
 
 ![](https://raw.githubusercontent.com/werleyst/387midterm/master/images/20170316_213150.jpg)
 
-[Code](https://github.com/werleyst/387midterm/wiki/Code)
+[Code](https://github.com/werleyst/387final/wiki/Code)
