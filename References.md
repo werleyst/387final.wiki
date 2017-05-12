@@ -7,4 +7,4 @@
  Horsey, Julian. "Arduino Wind Speed Meter Anemometer Project." Geeky Gadgets, Mar. 2016. Web. 5 May 2015.
 <http://www.geeky-gadgets.com/arduino-wind-speed-meter-anemometer-project-30032016/>.
 
-[Home](https://github.com/werleyst/387midterm/wiki)
+[Home](https://github.com/werleyst/387final/wiki)
