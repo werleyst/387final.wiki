@@ -16,4 +16,4 @@ The Race Committee is in charge of running the race for the competitors. They se
 
 The system for this project will aid a Race Committee in a multitude of ways. One feature is a timing system to accurately control audio signals in a starting sequence. Another is a wind speed sensor which helps determine race feasibility and length. For the midterm, the feature implemented is a GPS sensor and display. This will help the race committee calculate their compass heading as well as the distance between course markers and in navigation.
 
-[Materials](https://github.com/werleyst/387midterm/wiki/Materials)
+[Materials](https://github.com/werleyst/387final/wiki/Materials)
