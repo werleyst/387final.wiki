@@ -4,9 +4,9 @@ This system has 4 functionalities. User control is done entirely with one push b
 
 ## GPS Coordinates
 
-##Compass Heading
+## Compass Heading
 
-##Wind Sensor
+## Wind Sensor
 
 ![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/iANXdohDHl8/0.jpg)](https://www.youtube.com/watch?v=iANXdohDHl8)
 
