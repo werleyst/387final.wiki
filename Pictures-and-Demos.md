@@ -10,5 +10,5 @@ This system has 4 functionalities. User control is done entirely with one push b
 
 ![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/iANXdohDHl8/0.jpg)](https://www.youtube.com/watch?v=iANXdohDHl8)
 
-##Timer
+## Timer
 ![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/MTGGjrOdZCw/0.jpg)](https://www.youtube.com/watch?v=MTGGjrOdZCw)
