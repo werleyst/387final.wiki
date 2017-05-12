@@ -39,4 +39,4 @@ This Liquid Crystal Display contains the commonly-used HD44780 controller. It ca
 
 This sensor reads wind speeds through a turbine from speeds between 0 to 30 mph and outputs a voltage from 0-5V. This can be read through the analog input pins on the Arduino and speed is calculated linearly based on voltage. It runs on it's on 12 V power supper created by a battery pack.
 
-[Wiring & Assembly](https://github.com/werleyst/387midterm/wiki/Wiring-and-Assembly)
+[Wiring & Assembly](https://github.com/werleyst/387final/wiki/Wiring-and-Assembly)
