@@ -20,3 +20,4 @@ These lines are added into the setup method to intialize.
     lcd.begin(16, 2);
 
 
+[References](https://github.com/werleyst/387final/wiki/references)
