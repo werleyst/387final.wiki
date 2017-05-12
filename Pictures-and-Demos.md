@@ -12,12 +12,15 @@ This system has 4 functionalities. User control is done entirely with one push b
 ![](https://github.com/werleyst/387final/blob/master/images/20170512_080912.jpg)
 
 ## Wind Sensor
-![](https://github.com/werleyst/387final/blob/master/images/20170512_084404.jpg)
+![](https://github.com/werleyst/387final/blob/master/images/20170512_082039.jpg)
 
 Video:
 ![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/iANXdohDHl8/0.jpg)](https://www.youtube.com/watch?v=iANXdohDHl8)
 
 ## Timer
+![](https://github.com/werleyst/387final/blob/master/images/20170512_084404.jpg)
+
+
 Video:
 ![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/MTGGjrOdZCw/0.jpg)](https://www.youtube.com/watch?v=MTGGjrOdZCw)
 
