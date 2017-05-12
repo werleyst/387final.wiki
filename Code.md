@@ -59,7 +59,7 @@ The rest of the code is run continuously in the loop section. First it checks to
 
 If we are in coordinate mode display coordinates
 
-  // gps coordinate mode
+    // gps coordinate mode
     if(displayType == 1){
       dgps.update(desLat, desLon);   
       lcd.setCursor(0, 0); // sets cursor on the first line
