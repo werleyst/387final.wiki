@@ -1,4 +1,4 @@
-# Welcome to the Sailing Race Committee GPS Tool Wiki
+# Welcome to the Sailing Race Committee Tool Wiki
 Created By Sam Werley
 
 ![project pic](https://32414320wji53mwwch1u68ce-wpengine.netdna-ssl.com/wp-content/uploads/2015/07/Arduino_GPS_Shield-on_Leonardo.jpg)
