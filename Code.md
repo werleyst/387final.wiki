@@ -14,10 +14,32 @@ Include these next few lines of code to setup global variables for the LCD and g
     dGPS dgps = dGPS();
     LiquidCrystal lcd(12, 11, 5, 4, 3, 2);
 
-These lines are added into the setup method to intialize.
+These lines are added into the setup method to initialize.
 
     dgps.init();
     lcd.begin(16, 2);
+
+This code is all of the variables needed to read and calculate wind speed
+
+    int serial_in;
+    double x = 0;
+    double y = 0;
+    const int sensorPin = A1; //Defines the pin that the anemometer output is connected to
+    int sensorValue = 0; //Variable stores the value direct from the analog pin
+    float sensorVoltage = 0; //Variable that stores the voltage (in Volts) from the anemometer being sent to the analog pin
+    float windSpeed = 0; // Wind speed in meters per second (m/s)
+
+    float voltageConversionConstant = .004882814; //This constant maps the value provided from the analog read function, which ranges from 0 to 1023, to actual voltage, which ranges from 0V to 5V
+    int sensorDelay = 2000; //Delay between sensor readings, measured in milliseconds (ms)
+
+    //Anemometer Technical Variables
+    //The following variables correspond to the anemometer sold by Adafruit, but could be modified to fit other anemometers.
+
+    float voltageMin = .17; // Mininum output voltage from anemometer in mV.
+    float windSpeedMin = 1; // Wind speed in meters/sec corresponding to minimum voltage
+
+    float voltageMax = 4.5; // Maximum output voltage from anemometer in mV.
+    float windSpeedMax = 30; // Wind speed in meters/sec corresponding to maximum voltage
 
 
 [References](https://github.com/werleyst/387final/wiki/references)
