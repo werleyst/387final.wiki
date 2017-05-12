@@ -16,5 +16,6 @@ GPS coordinates and compass heading are useful for setting up a properly sized c
 * [Background](https://github.com/werleyst/387final/wiki/Background)
 * [Materials](https://github.com/werleyst/387final/wiki/Materials)
 * [Wiring & Assembly](https://github.com/werleyst/387final/wiki/Wiring-and-Assembly)
+* [Pictures & Demos](https://github.com/werleyst/387final/wiki/Pictures-and-Demos)
 * [Code](https://github.com/werleyst/387final/wiki/Code)
 * [References](https://github.com/werleyst/387final/wiki/References)
