@@ -28,4 +28,4 @@
 
 ![](https://raw.githubusercontent.com/werleyst/387midterm/master/images/20170316_213150.jpg)
 
-[Pictures & Demos](https://github.com/werleyst/387final/wiki/Pictures_and_Demos)
+[Pictures & Demos](https://github.com/werleyst/387final/wiki/Pictures-and-Demos)
