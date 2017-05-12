@@ -14,8 +14,10 @@ Include these next few lines of code to setup global variables for the LCD and g
     dGPS dgps = dGPS();
     LiquidCrystal lcd(12, 11, 5, 4, 3, 2);
 
-These lines are added into the setup method to initialize.
+These lines are added into the setup method to initialize the gps, lcd and serial connection to the wind sensor.
 
+    Serial.end();                  // Close any previously established connections
+    Serial.begin(9600); 
     dgps.init();
     lcd.begin(16, 2);
 
