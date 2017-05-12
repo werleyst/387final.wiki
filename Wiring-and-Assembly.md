@@ -20,12 +20,12 @@
 
 ## Here is a fritzing schematic of the setup.
 
-![](https://raw.githubusercontent.com/werleyst/387midterm/master/images/gps.PNG)
+![](https://raw.githubusercontent.com/werleyst/387final/master/images/gps.PNG)
 
 (The GPS shield looks different than the schematic suggests but it only has 4 needed connections)
 
 ## Here is what the result looks like
 
-![](https://raw.githubusercontent.com/werleyst/387midterm/master/images/20170316_213150.jpg)
+![](https://github.com/werleyst/387final/blob/master/images/20170512_080810.jpg)
 
 [Pictures & Demos](https://github.com/werleyst/387final/wiki/Pictures-and-Demos)
