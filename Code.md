@@ -41,7 +41,7 @@ This code is all of the variables needed to read and calculate wind speed
     float voltageMax = 4.5; // Maximum output voltage from anemometer in mV.
     float windSpeedMax = 30; // Wind speed in meters/sec corresponding to maximum voltage
 
-The rest of the code is run continuously in the loop section. First we check to see if a push button is pressed 
+The rest of the code is run continuously in the loop section. First it checks to see if a push button is pressed. If it is then the display mode is changed or the timer is started.
 
     if (digitalRead(button) == LOW){
         if(displayType == 4 & !start){ 
@@ -57,6 +57,20 @@ The rest of the code is run continuously in the loop section. First we check to 
           displayType++;
       }
 
+If we are in coordinate mode display coordinates
+
+  // gps coordinate mode
+    if(displayType == 1){
+      dgps.update(desLat, desLon);   
+      lcd.setCursor(0, 0); // sets cursor on the first line
+      lcd.print("Lat: ");
+      lcd.print(dgps.Lat(), 6); //outputs gps latitude measurement to LCD screen
+      
+      lcd.setCursor(0, 1); // sets cursor on next line
+      lcd.print("Lon: "); 
+      lcd.print(dgps.Lon(), 6); //outputs gps longitude measurment to LCD screen
+      
+    } 
 
 
 [References](https://github.com/werleyst/387final/wiki/references)
