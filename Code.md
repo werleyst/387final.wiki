@@ -42,20 +42,19 @@ This code is all of the variables needed to read and calculate wind speed
     float windSpeedMax = 30; // Wind speed in meters/sec corresponding to maximum voltage
 
 The rest of the code is run continuously in the loop section. First we check to see if a push button is pressed 
-
-> if (digitalRead(button) == LOW){
-    if(displayType == 4 & !start){ 
-      start = true;
-      seconds=0;
-      minutes=5;
-    }else if(displayType == 4){
-      lcd.clear();
-      start = false;
-      displayType = 1;
-    }else
-      lcd.clear();
-      displayType++;
-  }
+    if (digitalRead(button) == LOW){
+        if(displayType == 4 & !start){ 
+          start = true;
+          seconds=0;
+          minutes=5;
+        }else if(displayType == 4){
+          lcd.clear();
+          start = false;
+          displayType = 1;
+        }else
+          lcd.clear();
+          displayType++;
+      }
 
 
 
