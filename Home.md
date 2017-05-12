@@ -5,7 +5,7 @@ Created By Sam Werley
 
 ## Overview
 
-This project was done as a final for ECE 387 at Miami University and is a continuation of the * [midterm project](https://github.com/werleyst/387midterm/wiki
+This project was done as a final for ECE 387 at Miami University and is a continuation of the [midterm project](https://github.com/werleyst/387midterm/wiki
  
 
 ## Contents
