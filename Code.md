@@ -14,10 +14,8 @@ Include these next few lines of code to setup global variables for the LCD and g
     dGPS dgps = dGPS();
     LiquidCrystal lcd(12, 11, 5, 4, 3, 2);
 
-These lines are added into the setup method to initialize the gps, lcd and serial connection to the wind sensor.
+These lines are added into the setup method to initialize the GPS and LCD
 
-    Serial.end();                  // Close any previously established connections
-    Serial.begin(9600); 
     dgps.init();
     lcd.begin(16, 2);
 
@@ -42,6 +40,21 @@ This code is all of the variables needed to read and calculate wind speed
 
     float voltageMax = 4.5; // Maximum output voltage from anemometer in mV.
     float windSpeedMax = 30; // Wind speed in meters/sec corresponding to maximum voltage
+
+The rest of the code is run continuously in the loop section. First we check to see if a push button is pressed 
+`if (digitalRead(button) == LOW){
+    if(displayType == 4 & !start){ 
+      start = true;
+      seconds=0;
+      minutes=5;
+    }else if(displayType == 4){
+      lcd.clear();
+      start = false;
+      displayType = 1;
+    }else
+      lcd.clear();
+      displayType++;
+  }`
 
 
 [References](https://github.com/werleyst/387final/wiki/references)
