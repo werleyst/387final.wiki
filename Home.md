@@ -13,8 +13,8 @@ GPS coordinates and compass heading are useful for setting up a properly sized c
  
 
 ## Contents
-* [Background](https://github.com/werleyst/387midterm/wiki/Background)
-* [Materials](https://github.com/werleyst/387midterm/wiki/Materials)
-* [Wiring & Assembly](https://github.com/werleyst/387midterm/wiki/Wiring-and-Assembly)
-* [Code](https://github.com/werleyst/387midterm/wiki/Code)
-* [References](https://github.com/werleyst/387midterm/wiki/References)
+* [Background](https://github.com/werleyst/387final/wiki/Background)
+* [Materials](https://github.com/werleyst/387final/wiki/Materials)
+* [Wiring & Assembly](https://github.com/werleyst/387final/wiki/Wiring-and-Assembly)
+* [Code](https://github.com/werleyst/387final/wiki/Code)
+* [References](https://github.com/werleyst/387final/wiki/References)
